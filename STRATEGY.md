@@ -64,3 +64,14 @@ at 1.3%, so the entry qualifies and ranks, but it needs the final
 window's momentum to pay better than dev did.
 
 Validated locally before submission.
+
+## Pre-deadline risk note (25 Dec check)
+
+Fee hurdle, from the dev numbers above: total fees 0.050347775 SOL over
+63 round trips is about 0.00080 SOL per round trip, i.e. roughly
+3.2-7.3% of a single 0.011-0.025 SOL stake before any price move.
+That is why the low 1.33% max drawdown must not be read as profitability:
+guardrails were met on dev, but net PnL was still -0.121 SOL versus
+holding cash. Do not raise stake size to chase the guardrail; the
+existing small-stake sizing is the risk control, and any parameter
+retune needs a fresh grade-local run rather than a deadline-day guess.
