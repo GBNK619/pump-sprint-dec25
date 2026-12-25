@@ -62,3 +62,5 @@ Honest read: on the dev window this loses to holding cash — fee drag
 The final window is a different 6 hours; the small stakes keep drawdown
 at 1.3%, so the entry qualifies and ranks, but it needs the final
 window's momentum to pay better than dev did.
+
+Validated locally before submission.
